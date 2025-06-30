@@ -17,7 +17,7 @@ const Block: React.FC<BlockProps> = ({ title, description }) => {
       color: '#333',
       fontFamily: 'Arial, sans-serif'
     }}>
-      OHOHOOH
+      hehe
     </div>
   );
 };
